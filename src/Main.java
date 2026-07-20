@@ -1,14 +1,12 @@
 public class Main{
     public static void main(String[] args){
 
-        //  Şirkət işçiləri - Task 3
+EmanetHesabi emanet = new EmanetHesabi();
+emanet.sahibinAdi="Oliver";
+emanet.balansArtirma(100.0);
+emanet.illikFaiz(10);
 
-    Menecer menecer = new Menecer();
-    menecer.ad="Ayxan";
-    menecer.rehberlikEtmek();
-
-    Developer developer = new Developer();
-    developer.ad="Emin";
-    developer.kodYazmaq();
+        System.out.println("Hesab sahibi: " + emanet.sahibinAdi);
+        System.out.println("Son balans: " + emanet.balans);
     }
 }
