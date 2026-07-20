@@ -1,15 +1,16 @@
 public class Main{
     public static void main(String[] args){
 
-        Telefon telefon = new Telefon(); // encapsulation metodunu istifadə edirik
+Telebe telebe = new Telebe();
 
-        telefon.setBatareyaFaizi(75);   // düzgün
-        System.out.println("Cari faiz: " + telefon.getBatareyaFaizi() +"%");
+telebe.setTelebeAdi("Ayxan");
+telebe.setImtahanBali(96);
 
-        telefon.setBatareyaFaizi(120);  // yanlış
 
-        telefon.setBatareyaFaizi(50);   // düzgün
+telebe.getImtahanBali();
+telebe.getTelebeAdi();
 
-        System.out.println("Son vəziyyət: " + telefon.getBatareyaFaizi() + "%");
+System.out.println(
+        "Ad: " + telebe.getTelebeAdi() + ", Bal: " + telebe.getImtahanBali() + ", Qiymət: " + telebe.getQiymet());
     }
 }
