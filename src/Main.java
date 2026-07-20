@@ -1,16 +1,14 @@
 public class Main{
     public static void main(String[] args){
 
-Telebe telebe = new Telebe();
+        //  Şirkət işçiləri - Task 3
 
-telebe.setTelebeAdi("Ayxan");
-telebe.setImtahanBali(96);
+    Menecer menecer = new Menecer();
+    menecer.ad="Ayxan";
+    menecer.rehberlikEtmek();
 
-
-telebe.getImtahanBali();
-telebe.getTelebeAdi();
-
-System.out.println(
-        "Ad: " + telebe.getTelebeAdi() + ", Bal: " + telebe.getImtahanBali() + ", Qiymət: " + telebe.getQiymet());
+    Developer developer = new Developer();
+    developer.ad="Emin";
+    developer.kodYazmaq();
     }
 }
