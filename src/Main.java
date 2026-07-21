@@ -1,9 +1,9 @@
 public class Main{
     public static void main(String[] args){
 
-        KofeMasini masin = new KofeMasini();
+        Bankomat bankomat = new Bankomat();
 
-        masin.kofeHazirla();
-
+        bankomat.pulCek(700); // uğursuz
+        bankomat.pulCek(200); // uğurlu
     }
 }
