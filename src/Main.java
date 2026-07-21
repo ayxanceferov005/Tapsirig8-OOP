@@ -1,12 +1,10 @@
 public class Main{
     public static void main(String[] args){
 
-EmanetHesabi emanet = new EmanetHesabi();
-emanet.sahibinAdi="Oliver";
-emanet.balansArtirma(100.0);
-emanet.illikFaiz(10);
+Kalkulyator kalkulyator = new Kalkulyator();
 
-        System.out.println("Hesab sahibi: " + emanet.sahibinAdi);
-        System.out.println("Son balans: " + emanet.balans);
+        System.out.println(kalkulyator.vurma(2,3));
+        System.out.println(kalkulyator.vurma(5,6,2));
+        System.out.println(kalkulyator.vurma(2.5,4.2));
     }
 }
